@@ -4,3 +4,5 @@ The phase distortion (« PD ») technique consists of reading a sine wave at d
 Another method consisting in putting sine waves inside a « window » is used with some target waveforms, to mimic the effect of a resonant filter.
 
 This technique is purely digital and so the « color » is somewhat different from the « analog subtractive » method.
+
+You can learn more in this Wikipedia [article](https://en.m.wikipedia.org/wiki/Phase_distortion_synthesis)
